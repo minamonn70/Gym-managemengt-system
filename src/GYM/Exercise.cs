@@ -13,11 +13,11 @@ namespace GYM
         public TimeSpan start_time { set; get; }
         public Plan execise_plan { set; get; }
         public TimeSpan end_time { set; get; }
-        public  List<Customer> sutmited_customers{ set; get; }
-        public List<Time_table_of_exercise> exersice_times { set; get; }
+        public List<Customer> sutmited_customers { set; get; }
+        public List<ExerciseTimeTable> exersice_times { set; get; }
         public Exercise(Equipment eq)
         {
-            exersice_times = new List<Time_table_of_exercise>();
+            exersice_times = new List<ExerciseTimeTable>();
             equipmen_exercise = eq;                      
         }
         public TimeSpan durration_of_exercise()
@@ -26,7 +26,7 @@ namespace GYM
            
             return equipmen_exercise.duration_of_equipment;
         }
-        public bool availble_or_not_2(Time_table_of_exercise exeit)
+        public bool availble_or_not_2(ExerciseTimeTable exeit)
         {
             for (int x = 0; x < exersice_times.Count; x++)
             {
@@ -47,7 +47,7 @@ namespace GYM
             }
             return false;
         }
-        public void add_exercise_time(Time_table_of_exercise exeti)
+        public void add_exercise_time(ExerciseTimeTable exeti)
         {
             if(availble_or_not_2(exeti))
             {

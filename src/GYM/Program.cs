@@ -46,9 +46,9 @@ namespace GYM
             //      Console.WriteLine(pl1.exercise[pl1.exercise.Count-1].end_time);
             //        Console.WriteLine(" ");
             //        Console.WriteLine(h1.equipments.Count);
-            Time_table_of_exercise exeti1=new Time_table_of_exercise(star_time_of_exercise1,ex1);
-            Time_table_of_exercise exeti2 = new Time_table_of_exercise(star_time_of_exercise2, ex1);
-            Time_table_of_exercise exeti3 = new Time_table_of_exercise(star_time_of_exercise3, ex1);
+            ExerciseTimeTable exeti1 = new ExerciseTimeTable(star_time_of_exercise1, ex1);
+            ExerciseTimeTable exeti2 = new ExerciseTimeTable(star_time_of_exercise2, ex1);
+            ExerciseTimeTable exeti3 = new ExerciseTimeTable(star_time_of_exercise3, ex1);
             ex1.add_exercise_time(exeti1);
             ex1.add_exercise_time(exeti2);
             ex1.add_exercise_time(exeti3);
